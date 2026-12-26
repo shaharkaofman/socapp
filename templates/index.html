@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOC IOC Automation</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">SOC IOC Automation</div>
+        <div class="status">IOC Processing Tool</div>
+    </header>
+
+    <main class="container">
+        <section class="upload">
+            <h2>Upload Threat Intelligence CSV</h2>
+            <p class="muted">
+                Upload IOC feed and generate separate Elastic queries
+                for domains and IP addresses.
+            </p>
+            <div class="upload-actions">
+                <input type="file" id="csvFile" accept=".csv,text/csv">
+                <button id="processBtn" type="button">Process CSV</button>
+            </div>
+            <p id="statusMessage" class="status-message" role="status">
+                Choose a CSV file to begin.
+            </p>
+        </section>
+
+        <section class="cards">
+            <div class="card"><div class="card-title">URLs</div><div class="card-value" id="urlCount">0</div></div>
+            <div class="card"><div class="card-title">Domains</div><div class="card-value" id="domainCount">0</div></div>
+            <div class="card"><div class="card-title">Emails</div><div class="card-value" id="emailCount">0</div></div>
+            <div class="card"><div class="card-title">IPs</div><div class="card-value" id="ipCount">0</div></div>
+            <div class="card"><div class="card-title">SHA256</div><div class="card-value" id="sha256Count">0</div></div>
+            <div class="card"><div class="card-title">SHA1</div><div class="card-value" id="sha1Count">0</div></div>
+        </section>
+
+        <section class="grid">
+            <div class="panel">
+                <div class="panel-header"><span>DOMAINS</span><button type="button" data-copy="domains">Copy</button></div>
+                <div class="panel-body list" id="domains">Waiting for CSV...</div>
+            </div>
+            <div class="panel">
+                <div class="panel-header"><span>EMAILS</span><button type="button" data-copy="emails">Copy</button></div>
+                <div class="panel-body list" id="emails">Waiting for CSV...</div>
+            </div>
+            <div class="panel">
+                <div class="panel-header"><span>URLS</span><button type="button" data-copy="urls">Copy</button></div>
+                <div class="panel-body list" id="urls">Waiting for CSV...</div>
+            </div>
+            <div class="panel">
+                <div class="panel-header"><span>IPs</span><button type="button" data-copy="ips">Copy</button></div>
+                <div class="panel-body list" id="ips">Waiting for CSV...</div>
+            </div>
+            <div class="panel">
+                <div class="panel-header"><span>SHA256</span><button type="button" data-copy="sha256">Copy</button></div>
+                <div class="panel-body list" id="sha256">Waiting for CSV...</div>
+            </div>
+            <div class="panel">
+                <div class="panel-header"><span>SHA1</span><button type="button" data-copy="sha1">Copy</button></div>
+                <div class="panel-body list" id="sha1">Waiting for CSV...</div>
+            </div>
+        </section>
+
+        <section class="query-grid">
+            <div class="panel">
+                <div class="panel-header"><span>ELASTIC DOMAIN + URL QUERY</span><button type="button" data-copy="domainQueryBox">Copy</button></div>
+                <div class="panel-body"><textarea id="domainQueryBox" readonly placeholder="Domain query will appear here..."></textarea></div>
+            </div>
+            <div class="panel">
+                <div class="panel-header"><span>ELASTIC IP QUERY</span><button type="button" data-copy="ipQueryBox">Copy</button></div>
+                <div class="panel-body"><textarea id="ipQueryBox" readonly placeholder="IP query will appear here..."></textarea></div>
+            </div>
+        </section>
+
+        <div class="actions export-actions">
+            <button id="exportBtn" type="button">Export TXT</button>
+        </div>
+
+        <footer class="footer">SOC Investigation Toolkit</footer>
+    </main>
+    <script src="/app.js"></script>
+</body>
+</html>
