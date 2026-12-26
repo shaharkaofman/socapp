@@ -1,0 +1,6 @@
+reportBy,reportId,title,tlp,publishDate,emailIdentifier,fileName,fileIdentifier,md5,sha1,sha256,registry,filePath,domain,domainTimeOfLookup,ipPort,ip,url,networkIdentifier,reliability,description,version
+INCD,FC310264108,Phishing Campaign,CLEAR,28/10/2026,fred@newsletter.aztechtraining.com,,,,,,,,dizajnerskimebeli[.]com,,,,hxxps://dizajnerskimebeliy[.]com/7EmdAorS,,suspected,,1
+INCD,FC310264108,Phishing Campaign,CLEAR,28/10/2026,fredi.lankanary09995@gmail.com,,,,,,,,isudj.dizajnerskimebeliy[.]com,,,69[.]48[.]228[.]110,,,suspected,,1
+INCD,FC310264108,Phishing Campaign,CLEAR,28/10/2026,,,,,,3c2859567197e7e87ee02b7dedeaa93712867d00b9ffc2190ae3daa1a23cd0e1,,,azure[.]com,,,69[.]48[.]228[.]111,,,suspected,,1
+INCD,FC310264108,Phishing Campaign,CLEAR,28/10/2026,,,,,ba9f8c55fb7a6828d0f489f2f1d2da2e324283ae,,,,lhsdfkshkfshk.azure[.]com,,,,,,suspected,,1
+INCD,FC310264108,Phishing Campaign,CLEAR,28/10/2026,,,,2e996235dd4a80c09897b77423d08f58,,,,,,,,,,,suspected,,1
