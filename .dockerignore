@@ -9,3 +9,5 @@ venv/
 .env.*
 Uploads/
 uploads/
+socapp_flask_files/
+socapp_flask_files.zip
