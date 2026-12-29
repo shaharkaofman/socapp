@@ -188,6 +188,13 @@ resource "aws_security_group" "web" {
     security_groups = [aws_security_group.alb.id]
   }
 
+  ingress {
+    description     = "SSH only from Bastion"
+    from_port       = 22
+    to_port         = 22
+    protocol        = "tcp"
+    security_groups = [aws_security_group.bastion.id]
+  }
   egress {
     from_port   = 0
     to_port     = 0
