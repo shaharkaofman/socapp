@@ -10,3 +10,14 @@ venv/
 .vscode/
 Uploads/
 uploads/
+
+# Sensitive files
+*.pem
+*.key
+.env
+
+# Terraform generated files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
