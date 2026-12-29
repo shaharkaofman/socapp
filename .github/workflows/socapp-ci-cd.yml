@@ -29,7 +29,11 @@ jobs:
 
       - name: Run Python syntax check
         run: |
-          python -m py_compile app.py ioc_parser.py
+          python -m py_compile app.py ioc_parser.py test_app.py
+
+      - name: Run Flask tests
+        run: |
+          python -m unittest discover -v
 
       - name: Build Docker image
         run: |
